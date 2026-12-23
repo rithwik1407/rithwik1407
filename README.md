@@ -1,5 +1,5 @@
 <a href="https://bitfolio-kappa.vercel.app">
-  <img src="assets/hero.svg" width="100%" alt="Akula Rithwik. Software Engineer, Full-Stack Developer, AI Enthusiast. See my live portfolio at bitfolio-kappa.vercel.app">
+  <img src="assets/banner.svg" width="100%" alt="Akula Rithwik. Software Engineer, Full-Stack Developer, AI Enthusiast. See my live portfolio at bitfolio-kappa.vercel.app">
 </a>
 
 ### [Visit my live portfolio](https://bitfolio-kappa.vercel.app)
