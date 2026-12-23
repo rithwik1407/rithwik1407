@@ -1,11 +1,36 @@
+<a href="https://bitfolio-kappa.vercel.app">
+  <img src="assets/hero.svg" width="100%" alt="Akula Rithwik. Software Engineer, Full-Stack Developer, AI Enthusiast. See my live portfolio at bitfolio-kappa.vercel.app">
+</a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rithwik_1403) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rithwik-akula-54509b291?utm_source=share_via&utm_content=profile&utm_medium=member_ios) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Bittu14_07) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rithwik140705@gmail.com) 
+### [Visit my live portfolio](https://bitfolio-kappa.vercel.app)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rithwik1407&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rithwik1407&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rithwik1407&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+It has a 3D scene and an AI twin that answers questions about my work. I'm a CSE-AIML student at VNR VJIET, placed at Bristol Myers Squibb as an Associate Software Engineer.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c4def?style=for-the-badge&logo=vercel&logoColor=white)](https://bitfolio-kappa.vercel.app)
+[![Ask my AI twin](https://img.shields.io/badge/Ask_my_AI_twin-150e2c?style=for-the-badge&logo=googlegemini&logoColor=22d3ee)](https://bitfolio-kappa.vercel.app/ai-studio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/rithwik-akula-54509b291)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rithwik140705@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rithwik_1403)
+[![X](https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Bittu14_07)
+
+## Featured projects
+
+<p>
+  <a href="https://bitfolio-kappa.vercel.app/projects/squadsync"><img src="assets/project-squadsync.svg" width="49%" alt="SquadSync. Live team app that alerts only the players picked for a match."></a>
+  <a href="https://bitfolio-kappa.vercel.app/projects/kubernetes-ids"><img src="assets/project-kubernetes-ids.svg" width="49%" alt="Kubernetes IDS. Detects cluster attacks and draws attackers into isolated decoys."></a>
+  <a href="https://bitfolio-kappa.vercel.app/projects/morning-pulse-ai"><img src="assets/project-morning-pulse-ai.svg" width="49%" alt="Morning Pulse AI. Daily market brief that ranks the news and answers with sources."></a>
+  <a href="https://bitfolio-kappa.vercel.app/projects/neurofs"><img src="assets/project-neurofs.svg" width="49%" alt="NeuroFS. Sorts your files into folders by meaning, on your own machine."></a>
+</p>
+
+## Tech stack
+
+<a href="https://bitfolio-kappa.vercel.app">
+  <img src="assets/tech-stack.svg" width="100%" alt="Languages and web: Python, Java, JavaScript, TypeScript, C, C++, C#, HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap, Vite. Backend, data and AI: Node.js, Express, FastAPI, Spring Boot, MongoDB, PostgreSQL, MySQL, RAG, AI agents, LLMs, PyTorch, Scikit-learn, NumPy, Pandas. Tools: Git, GitHub, GitHub Actions, Docker, Kubernetes, npm, Power BI, Canva, Adobe Photoshop.">
+</a>
+
+## GitHub activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=rithwik1407&show_icons=true&hide_rank=true&hide=stars,issues,contribs&hide_border=true&bg_color=0b0819&title_color=a78bfa&text_color=cbd5e1&icon_color=22d3ee" height="170" alt="GitHub activity totals for rithwik1407">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rithwik1407&layout=compact&hide_border=true&bg_color=0b0819&title_color=a78bfa&text_color=cbd5e1" height="170" alt="Languages used most in rithwik1407's repositories">
+</p>
